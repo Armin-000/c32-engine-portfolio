@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="C32 Engine Portfolio — a cinematic real-time 3D engine experience built with Three.js, JavaScript and GLB rendering."
+  />
+
+  <title>C32 Engine | 3D Portfolio Experience</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p>Loading 3D engine experience...</p>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="webgl"></canvas>
+
+  <!-- Background Effects -->
+  <div class="noise"></div>
+
+  <!-- Scroll Progress -->
+  <div class="progress">
+    <span></span>
+  </div>
+
+  <!-- Main Content -->
+  <main class="site-main">
+
+    <!-- Hero Section -->
+    <section class="panel hero" data-step="0">
+      <div class="content left">
+        <p class="eyebrow typewriter">Interactive 3D Portfolio</p>
+
+        <h1>
+          <span class="typewriter">C32</span>
+          <span class="title-line typewriter">Engine</span>
+        </h1>
+
+        <p class="lead typewriter">
+          A cinematic real-time 3D engine experience built with Three.js,
+          JavaScript and GLB rendering technology. The project combines
+          animated camera movement, dynamic lighting and an interactive
+          exploded engine breakdown.
+        </p>
+      </div>
+
+      <div class="section-tag">
+        01 / HERO
+      </div>
+    </section>
+
+    <!-- Camera Experience -->
+    <section class="panel" id="experience" data-step="1">
+      <div class="content right">
+        <p class="eyebrow typewriter">Experience</p>
+
+        <h2 class="typewriter">
+          Scroll-Based 3D Motion
+        </h2>
+
+        <p class="typewriter">
+          The engine model is the main visual element of the page. As the user
+          scrolls, the camera moves smoothly between different cinematic angles,
+          while the model rotates and transitions naturally through each scene.
+        </p>
+      </div>
+
+      <div class="section-tag">
+        02 / CAMERA
+      </div>
+    </section>
+
+    <!-- Technologies -->
+    <section class="panel" id="technologies" data-step="2">
+      <div class="content left narrow">
+        <p class="eyebrow typewriter">Technologies</p>
+
+        <h2 class="typewriter">
+          Modern Web Stack
+        </h2>
+
+        <p class="typewriter">
+          The project is developed using HTML, CSS, JavaScript and Three.js.
+          The GLB model is rendered in real time using WebGL, dynamic lighting,
+          physically based materials and optimized animation logic.
+        </p>
+
+        <ul class="tech-list">
+          <li>Three.js</li>
+          <li>JavaScript Modules</li>
+          <li>GLB Rendering</li>
+          <li>WebGL Canvas</li>
+          <li>Scroll Animation</li>
+        </ul>
+      </div>
+
+      <div class="section-tag">
+        03 / STACK
+      </div>
+    </section>
+
+    <!-- Engine Breakdown -->
+    <section class="panel" id="breakdown" data-step="3">
+      <div class="content right narrow">
+        <p class="eyebrow typewriter">Engine.glb</p>
+
+        <h2 class="typewriter">
+          Mechanical Breakdown
+        </h2>
+
+        <p class="typewriter">
+          The engine.glb model contains separated mechanical components and
+          grouped parts. JavaScript controls these elements during scrolling,
+          creating an exploded-view animation that highlights the engine block,
+          turbo, exhaust system and internal mechanical structure.
+        </p>
+      </div>
+
+      <div class="section-tag">
+        04 / EXPLODE
+      </div>
+    </section>
+
+    <!-- Live Demo -->
+    <section class="panel outro" id="live-demo" data-step="4">
+      <div class="content left">
+        <p class="eyebrow typewriter">Live Demo</p>
+
+        <h2 class="typewriter">
+          Explore the Engine
+        </h2>
+
+        <p class="typewriter">
+          Visit the live version of the project and explore the interactive C32
+          engine directly in the browser through smooth animations, cinematic
+          transitions and real-time 3D rendering.
+        </p>
+
+        <div class="buttons">
+          <a
+            class="cta"
+            href="http://c32-engine.alphawave.hr/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit Live Project
+          </a>
+
+          <a
+            class="cta secondary github-cta"
+            href="https://github.com/Armin-000"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit GitHub profile"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.68-1.29-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18A11.1 11.1 0 0 1 12 6c.98 0 1.97.13 2.89.38 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="section-tag">
+        05 / LIVE
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scroll Mouse -->
+  <div class="scroll-mouse" aria-hidden="true">
+    <span></span>
+  </div>
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <!-- Main Script -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
