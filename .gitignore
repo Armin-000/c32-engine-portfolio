@@ -1,1 +1,31 @@
+# macOS
 .DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build folders
+dist
+build
+
+# Environment variables
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# OS generated
+Thumbs.db
